@@ -20,6 +20,12 @@ Atualmente estou me especializando na trilha Desenvolvedor Back-End Java pela Al
 
 📌 Você pode acompanhar a evolução do projeto no repositório:
 👉 Estoque-Gold-pan
+---
+## 📫 Contato
+
+🔗 LinkedIn: https://www.linkedin.com/in/alexsander-santos-b010051b5 
+
+📩 Email: santosalexsander151@gmail.com  
 
 ---
 
