@@ -18,8 +18,12 @@ Atualmente estou me especializando na trilha Desenvolvedor Back-End Java pela Al
 
 🚀 No momento, estou desenvolvendo um sistema de gestão de estoque para a empresa onde trabalho, com foco em controle de produtos, produção e rastreabilidade de lotes.
 
-📌 Você pode acompanhar a evolução do projeto no repositório:
-👉 https://github.com/Alexsander96-dev/sistema-gestao-estoque
+## 🧠 Projetos em Destaque
+
+### 📦 Sistema de Gestão de Estoque (Java)
+Controle de estoque com menu interativo, rastreabilidade por lote, e estrutura orientada a produção e matéria-prima.
+
+➡️ https://github.com/Alexsander96-dev/sistema-gestao-estoque
 ---
 ## 📫 Contato
 
