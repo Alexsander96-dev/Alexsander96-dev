@@ -2,7 +2,7 @@
 
 ## 💻 Desenvolvedor Back-End Java
 
-Sou estudante de **Análise e Desenvolvimento de Sistems** pela **Universidade Cruzeiro do Sul** e apaixonado por desenvolvimento Back-End.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** pela **Universidade Cruzeiro do Sul** e apaixonado por desenvolvimento Back-End.
 
 Atualmente foco meus estudos em **Java** e no ecossistema **Spring**, desenvolvendo projetos práticos que simulam cenários reais de mercado, aplicando boas práticas, arquitetura em camadas e APIs REST.
 
